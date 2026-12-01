@@ -141,7 +141,7 @@ Technical Support · Hardware Maintenance · Troubleshooting · Networks · Infr
 ## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=soares-dev7&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=soares-dev7&hide_border=true&theme=transparent" alt="GitHub stats"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soares-dev7&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/>
 </p>
 
