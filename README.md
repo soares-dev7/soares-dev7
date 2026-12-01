@@ -27,7 +27,7 @@ I am an IT technician and Information Technology student with about four years o
 
 - **Focus:** backend development with Java and Spring Boot, and web applications with React and Next.js
 - **Entrepreneurship:** co-founder of Nexos Enterprise, a B2B company that turns business needs into digital products
-- **Hackathons:** two projects built for Hack Brasil 2026, in the Cybersecurity and Logistics & Automation tracks
+- **Hackathons:** built Resgate de Alimentos for Hack Brasil 2026, in the Logistics & Automation track
 - **Practice:** daily problem solving on Beecrowd in Java, Python and SQL
 
 ## Featured projects
@@ -50,15 +50,6 @@ I am an IT technician and Information Technology student with about four years o
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Coach Anti-Phishing</h3>
-      <p>Security awareness trainer for employees of small and medium businesses. Users face realistic email and WhatsApp scams inside a fully simulated inbox, get instant feedback on the warning signs, and managers track results by person and scam type. Optional AI-generated explanations.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>AI</code></p>
-      <p><sub>Hack Brasil 2026 · Cybersecurity track</sub></p>
-      <a href="https://github.com/soares-dev7/Coach-Anti-Phishing-">
-        <img src="https://img.shields.io/badge/View-Repository-24292F?style=flat-square&logo=github&logoColor=white" alt="Coach Anti-Phishing repository"/>
-      </a>
-    </td>
-    <td width="50%" valign="top">
       <h3>Resgate de Alimentos</h3>
       <p>Food rescue platform that connects businesses with surplus food to NGOs and community kitchens. Donors register donations, NGOs reserve them on a map, the system suggests an optimized pickup route and an impact dashboard reports kg rescued, meals and CO₂ avoided.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Maps</code></p>
@@ -67,22 +58,20 @@ I am an IT technician and Information Technology student with about four years o
         <img src="https://img.shields.io/badge/View-Repository-24292F?style=flat-square&logo=github&logoColor=white" alt="Resgate de Alimentos repository"/>
       </a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Revival OS</h3>
       <p>Custom Linux distribution based on Debian 13 Trixie, with an XFCE desktop, its own visual identity and applications. Builds a hybrid BIOS + UEFI ISO with live-build through an automated Makefile pipeline.</p>
       <p><code>Linux</code> <code>Debian</code> <code>Shell</code> <code>Python</code></p>
       <p><sub>Private repository · In development</sub></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>ISA</h3>
       <p>2D educational platformer: the player explores four areas, collects ores that unlock questions and faces a final boss. Answers are stored in SQLite and turned into a PDF report for teachers.</p>
       <p><code>Python</code> <code>Pygame</code> <code>SQLite</code></p>
       <p><sub>Private repository</sub></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Beecrowd Solutions</h3>
       <p>Daily log of programming challenge solutions, organized by language, with a cross-platform Python script that scaffolds each solution, updates the progress table and commits automatically.</p>
@@ -91,6 +80,8 @@ I am an IT technician and Information Technology student with about four years o
         <img src="https://img.shields.io/badge/View-Repository-24292F?style=flat-square&logo=github&logoColor=white" alt="Beecrowd repository"/>
       </a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>IAC Calculator</h3>
       <p>Desktop calculator with a graphical interface, built with an object-oriented structure and separated calculation logic.</p>
